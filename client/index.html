@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PixelForge — A multiplayer 3D block-building game platform. Create, share, and play worlds with friends." />
+  <title>PixelForge — Build Your World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Start Overlay -->
+  <div id="start-overlay">
+    <div class="start-content">
+      <div class="logo-glow"></div>
+      <h1>⚒️ PixelForge</h1>
+      <p class="tagline">Build Your World. Together.</p>
+      <button id="play-btn">▶ Click to Play</button>
+      <div class="controls-grid">
+        <div class="control-item"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Move</span></div>
+        <div class="control-item"><kbd>Space</kbd><span>Jump</span></div>
+        <div class="control-item"><kbd>🖱️ Left</kbd><span>Place Block</span></div>
+        <div class="control-item"><kbd>🖱️ Right</kbd><span>Remove Block</span></div>
+        <div class="control-item"><kbd>1</kbd>–<kbd>0</kbd><span>Select Block</span></div>
+        <div class="control-item"><kbd>Esc</kbd><span>Pause</span></div>
+      </div>
+      <p class="version">v0.1.0 — Local Prototype</p>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="crosshair">
+      <div class="cross-h"></div>
+      <div class="cross-v"></div>
+    </div>
+    <div id="block-palette"></div>
+    <div id="top-bar">
+      <div id="connection-status" class="hud-chip">
+        <span class="status-dot"></span>
+        <span class="status-text">Connecting...</span>
+      </div>
+      <div id="player-count" class="hud-chip">👥 1</div>
+    </div>
+    <div id="position-display" class="hud-chip">X: 0 Y: 0 Z: 0</div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
